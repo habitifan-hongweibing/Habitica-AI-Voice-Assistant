@@ -1,0 +1,7 @@
+{
+  "name": "Habitica AI Voice Assistant",
+  "description": "A web service that allows users to manage their Habitica tasks using voice or text commands, interpreted by a Large Language Model (LLM), with an interactive preview of the proposed actions.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
